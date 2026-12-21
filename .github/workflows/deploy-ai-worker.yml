@@ -1,5 +1,7 @@
 name: Deploy Creator AI Studio backend
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
