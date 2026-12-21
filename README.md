@@ -21,3 +21,8 @@ npm run dev
 3. Video generation provider endpoint, job polling, preview and export.
 
 Never put private API keys in frontend source code or commit them to GitHub. Use server-side environment secrets for production.
+
+
+## Deployment
+
+The site is deployed to GitHub Pages using the Actions workflow in `.github/workflows/deploy.yml`.
