@@ -22,7 +22,10 @@ jobs:
         with:
           node-version: 20
       - run: npm install
-      - name: Build site\n        run: npm run build\n        env:\n          VITE_AI_API_URL: ${{ secrets.VITE_AI_API_URL }}
+      - name: Build site
+        run: npm run build
+        env:
+          VITE_AI_API_URL: ${{ secrets.VITE_AI_API_URL }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
